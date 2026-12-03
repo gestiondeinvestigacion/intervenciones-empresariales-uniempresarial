@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T20:13:46+00:00",
+ "actualizado": "2026-12-03T22:18:14.287603+00:00",
  "filas": [
   {
    "Periodo": "2021-2",
@@ -485,15 +485,6 @@
    "Participantes": 1,
    "Propuestas": 0,
    "Estudiantes": 8,
-   "CasosExito": 0
-  },
-  {
-   "Periodo": "2027-1",
-   "Programa": "Sin programa",
-   "Empresas": 2,
-   "Participantes": 1,
-   "Propuestas": 0,
-   "Estudiantes": 0,
    "CasosExito": 0
   }
  ]
