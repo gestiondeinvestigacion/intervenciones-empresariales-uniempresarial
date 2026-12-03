@@ -1,0 +1,42 @@
+# Recibe cada noche las cifras agregadas que envía Power Automate (flujo IE_19_EstadisticasPublicas)
+# con un evento repository_dispatch, las valida y publica data.json. GitHub Pages se actualiza solo con el commit.
+name: Actualizar cifras
+
+on:
+  repository_dispatch:
+    types: [estadisticas]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # La carga va en una variable de entorno, nunca dentro del script: así no se puede inyectar código.
+      - name: Validar y escribir data.json
+        env:
+          CARGA: ${{ toJson(github.event.client_payload) }}
+        run: python scripts/guardar_datos.py
+
+      - name: Publicar si cambió
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "Sin cambios en las cifras."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Cifras actualizadas"
+          git push
