@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T07:00:59.294602+00:00",
+ "actualizado": "2026-12-21T16:32:00.674790+00:00",
  "filas": [
   {
    "Periodo": "2021-2",
@@ -488,5 +488,26 @@
    "CasosExito": 0
   }
  ],
- "convocatorias": []
+ "convocatorias": [
+  {
+   "Periodo": "2027-1",
+   "Situacion": "En curso",
+   "Apertura": "2027-01-18",
+   "Cierre": "2027-01-31",
+   "FinProyectos": "2027-07-17",
+   "Cupo": 150,
+   "Validacion": 39,
+   "ValidacionCCB": 2,
+   "EsperaProfesor": 0,
+   "ConProfesor": 0,
+   "Reuniones": 0,
+   "Sistematizacion": 0,
+   "Finalizadas": 0,
+   "NoContinuan": 0,
+   "Participantes": 0,
+   "Propuestas": 0,
+   "Estudiantes": 0,
+   "CasosExito": 0
+  }
+ ]
 }
