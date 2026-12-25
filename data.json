@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T07:01:59.843171+00:00",
+ "actualizado": "2026-12-25T07:02:04.337632+00:00",
  "filas": [
   {
    "Periodo": "2021-2",
@@ -496,7 +496,7 @@
    "Cierre": "2027-07-31",
    "FinProyectos": "2027-07-31",
    "Cupo": 150,
-   "Validacion": 46,
+   "Validacion": 47,
    "ValidacionCCB": 0,
    "EsperaProfesor": 0,
    "ConProfesor": 0,
